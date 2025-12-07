@@ -1,0 +1,169 @@
+/* ========================= */
+/* FONDO HD + CENTRADO       */
+/* ========================= */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    font-family: 'Georgia', serif;
+    text-align: center;
+    color: #e8d9b9;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ========================= */
+/* CONTENEDOR                */
+/* ========================= */
+.container {
+    max-width: 520px;
+    width: 92%;
+    margin: 0 auto;
+    padding-top: 40px; /* más lleno */
+}
+
+/* ========================= */
+/* LOGO                      */
+/* ========================= */
+.logo {
+    width: 65%;
+    max-width: 280px; /* más grande */
+    margin: 0 auto 20px; /* más espacio */
+    display: block;
+}
+
+/* ========================= */
+/* DESCRIPCIÓN               */
+/* ========================= */
+.desc {
+    font-size: 20px;
+    color: #c9a86a;
+    margin-top: 10px;
+    margin-bottom: 28px; /* más espacio */
+    line-height: 1.5;
+}
+
+/* ========================= */
+/* BOTONES                   */
+/* ========================= */
+.link-btn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    position: relative;
+    gap: 16px; /* más aire */
+    width: 100%;
+    margin: 18px auto; /* más separación */
+    padding: 18px 20px; /* más grande */
+
+    background: var(--btn-color, rgba(27, 39, 53, 0.8));
+
+    border-radius: 16px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 19px;
+
+    border: 1px solid rgba(0, 120, 255, 0.25);
+    box-shadow: 0 0 12px rgba(0, 120, 255, 0.35);
+
+    transition: 0.25s ease-in-out;
+    backdrop-filter: blur(2px);
+}
+
+.link-btn span {
+    position: absolute;
+    left: 0;
+    right: 0;
+    text-align: center;
+    pointer-events: none;
+}
+
+/* Hover */
+.link-btn:hover {
+    opacity: 0.9;
+    transform: scale(1.045);
+}
+
+/* Active */
+.link-btn:active {
+    transform: scale(0.97);
+}
+
+/* Iconos */
+.icon {
+    width: 26px;
+    height: 26px;
+    filter: brightness(0) invert(1);
+    flex-shrink: 0;
+}
+
+/* ========================= */
+/* COLORES POR PLATAFORMA    */
+/* ========================= */
+.btn-instagram {
+    --btn-color: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+.btn-youtube {
+    --btn-color: #FF0000;
+}
+
+.btn-x {
+    --btn-color: #1b2f7a;
+    box-shadow: 0 0 14px rgba(27, 47, 122, 0.45);
+}
+
+.btn-tiktok {
+    --btn-color: #157a6e;
+    box-shadow: 0 0 16px rgba(21, 122, 110, 0.40);
+}
+
+/* ========================= */
+/* RESPONSIVE MOBILE         */
+/* ========================= */
+@media (max-width: 480px) {
+
+    body {
+        min-height: 100vh;
+        padding: 0;
+    }
+
+    .container {
+        width: 90%;
+        padding-top: 35px; /* más lleno */
+    }
+
+    .logo {
+        width: 78%;
+        max-width: 240px;
+        margin-bottom: 18px;
+    }
+
+    .desc {
+        font-size: 18px;
+        margin-bottom: 22px;
+    }
+
+    .link-btn {
+        width: 85%;
+        max-width: 350px;
+        margin: 14px auto;
+        padding: 16px 14px;
+        border-radius: 14px;
+        font-size: 17px;
+        gap: 12px;
+    }
+
+    .icon {
+        width: 23px;
+        height: 23px;
+    }
+
+    .link-btn span {
+        font-size: 16.5px;
+    }
+}
